@@ -1,0 +1,26 @@
+site_name: anywidgets
+site_description: Custom anywidget components
+repo_url: https://github.com/andyrobreid/anywidgets
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+nav:
+  - Home: index.md
+  - Widgets:
+      - Signal draw: widgets/signal-draw.md
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences

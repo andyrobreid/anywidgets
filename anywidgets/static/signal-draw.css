@@ -1,0 +1,122 @@
+.can-signal-widget {
+  color: var(--can-fg);
+}
+
+.can-signal-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .55rem;
+  margin-bottom: .5rem;
+  font: 13px system-ui, sans-serif;
+}
+
+.can-signal-controls label {
+  display: inline-flex;
+  align-items: center;
+  gap: .3rem;
+}
+
+.can-signal-controls input[type="number"] {
+  width: 5.5rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .4rem;
+  padding: .16rem .3rem;
+  background: var(--can-control-bg);
+  color: var(--can-fg);
+}
+
+.can-signal-controls input[type="range"] {
+  width: 11rem;
+}
+
+.can-signal-controls button {
+  border: 1px solid #94a3b8;
+  border-radius: 999px;
+  background: var(--can-control-bg);
+  color: var(--can-fg);
+  padding: .22rem .6rem;
+  cursor: pointer;
+}
+
+.can-signal-controls button.danger {
+  border-color: #dc2626;
+}
+
+.can-signal-controls .hint {
+  color: #64748b;
+}
+
+.can-signal-svg {
+  --can-plot-bg: #f8fafc;
+  --can-fg: #0f172a;
+  --can-control-bg: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  touch-action: none;
+  cursor: crosshair;
+  max-width: 940px;
+}
+
+.can-signal-svg .grid {
+  stroke: #cbd5e1;
+  stroke-dasharray: 4 6;
+  stroke-width: 1;
+}
+
+.can-signal-svg .axis {
+  stroke: #64748b;
+  stroke-width: 2;
+}
+
+.can-signal-svg .tick {
+  fill: #64748b;
+  font: 12px system-ui, sans-serif;
+}
+
+.can-signal-svg .label {
+  fill: #334155;
+  font: 13px system-ui, sans-serif;
+  font-weight: 600;
+}
+
+.can-signal-svg .node {
+  transition: r .08s ease, stroke-width .08s ease;
+}
+
+@media (prefers-color-scheme: dark) {
+  .can-signal-widget {
+    --can-fg: #e5e7eb;
+  }
+
+  .can-signal-controls input[type="number"],
+  .can-signal-controls button {
+    --can-control-bg: #111827;
+    border-color: #475569;
+  }
+
+  .can-signal-controls .hint {
+    color: #94a3b8;
+  }
+
+  .can-signal-svg {
+    --can-plot-bg: #0f172a;
+    border-color: #475569;
+  }
+
+  .can-signal-svg .grid {
+    stroke: #334155;
+  }
+
+  .can-signal-svg .axis {
+    stroke: #94a3b8;
+  }
+
+  .can-signal-svg .tick {
+    fill: #cbd5e1;
+  }
+
+  .can-signal-svg .label {
+    fill: #e5e7eb;
+  }
+}
